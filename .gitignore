@@ -1,0 +1,49 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Model files
+models/
+.cache/
+huggingface/
+*.safetensors
+*.bin
+
+# Reports
+reports/*.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+temp/
+tmp/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Training datasets
+datasets/ag_news/
+
+# Generated reports
+reports/*.txt
